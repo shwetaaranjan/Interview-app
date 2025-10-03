@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.dark-theme {
+  --bg: #071124;
+  --fg: #fff;
+  --primary: #096dd9;
+  background: var(--bg);
+  color: var(--fg);
+}
